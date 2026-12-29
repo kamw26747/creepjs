@@ -1,3 +1,5 @@
+
+> **Aurora verification mirror:** this fork (kamw26747/creepjs) is used only to test Aurora Browser fingerprint environments; see AURORA-VERIFY.md. Upstream code and MIT license are unchanged.
 # CreepJS™
 
 > [!CAUTION]
